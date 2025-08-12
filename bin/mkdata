@@ -1,0 +1,4 @@
+for i in `seq 1 5`
+do
+    magick -size 800x800 xc:"#ADD8E6" -gravity center -pointsize 100 -fill black -annotate 0 "photo-$i" data/photo-$i.jpg
+done
