@@ -1,4 +1,4 @@
-module photogrep
+module github.com/mschilli/photogrep
 
 go 1.23.1
 
